@@ -1,6 +1,7 @@
 import { LangProvider } from "@/lib/LanguageContext";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import HowItWorks from "@/components/HowItWorks";
 import Process from "@/components/Process";
 import Portfolio from "@/components/Portfolio";
 import Testimonials from "@/components/Testimonials";
@@ -14,11 +15,12 @@ export default function Home() {
       <main>
         <Navbar />
         <Hero />
+        <HowItWorks />
         <Process />
         <Portfolio />
         <Testimonials />
         <AboutUs />
-<QuoteForm />
+        <QuoteForm />
         <Footer />
       </main>
     </LangProvider>
